@@ -1,0 +1,24 @@
+.eventos{
+    .card{
+        &:hover{
+            cursor: pointer;
+        }
+        img{
+            border-radius: .5rem;
+        }
+        .fecha{
+            color: #877457;
+        }
+    }
+}
+.escalar{
+    transition-property: transform;
+    transition-duration: .3s;
+}
+.escalar:hover{
+    transform: scale(1.1);
+}
+html{
+    scrollbar-width: thin; 
+    scrollbar-color: rgb(187, 111, 111) rgb(248, 80, 2);
+}

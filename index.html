@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeti</title>
+    <meta name="description" content="Meeti y aprendiendo bootsrap 5 y SASS.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="src/scss/style.scss">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- <link rel="stylesheet" href="build/css/style.css"> -->
+    <link rel="stylesheet" href="build/css/meeti.css">
+</head>
+<header class="container-xl header">
+    <div class="row align-items-center">
+        <div class="col-md-6 mb-5 mb-md-0">
+            <img class="logo mx-auto" src="img/logo.svg" alt="logo meeti">
+            <h1 class="display-1">
+                Unete, la vida esta en un meeti
+            </h1>
+            <p class="fs-3">
+                Unete a mas de 300 mil organizadores que estan compartiendo su pasión.
+            </p>
+            <a href="#" class="btn btn-danger escalar">Inicia un grupo</a>
+        </div>
+        <div class="col-md-6">
+            <img class="img-fluid border p-3" src="img/header.jpg" alt="imagen header">
+        </div>
+    </div>
+</header>
+<body data-aos="zoom-in">
+    <section class="container-xl">
+        <h2 class="fs-1 text-center">Como funciona Meeti</h2>
+        <p class="w-50 text-center mx-auto">Conoce a personas nuevas que compartan tus intereses a traves de eventos en línea y en persona. Crear una cuenta es gratis.</p>
+        <div class="row mt-5">
+            <div class="col-md-4">
+                <img class="img-fluid" src="img/icono_1.svg" alt="Imagen icono">
+                <h3 class="text-secondary text-center fs-4 ">Unete a un grupo</h3>
+                <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis officia numquam, pariatur </p>
+            </div>
+
+            <div class="col-md-4">
+                <img class="img-fluid" src="img/icono_2.svg" alt="Imagen icono">
+                <h3 class="text-secondary text-center fs-4 ">Administra asistentes</h3>
+                <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis officia numquam, pariatur </p>
+            </div>
+
+            <div class="col-md-4">
+                <img class="img-fluid" src="img/icono_3.svg" alt="Imagen icono">
+                <h3 class="text-secondary text-center fs-4 ">Crece tu comunidad</h3>
+                <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis officia numquam, pariatur </p>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center my-5">
+            <a href="#" class="btn btn-secondary text-white escalar">Unirse a meeti</a>
+        </div>
+    </section>
+
+    <main class="container-xl eventos mt-5">
+        <div class="d-flex justify-content-between">
+            <h2>Proximos eventos</h2>
+            <a href="#" class="text-secondary text-decoration-none d-sm-block escalar">Explora mas eventos</a>
+        </div>
+        <div class="row mt-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="card-img-top" src="img/evento_1.jpg" alt="imagen evento">
+                    <div class="card-body">
+                        <p class="card-text fecha fw-bold">10 de dicciembre 20:00 horas</p>
+                        <h3 class="card-title fs-5">Diseño de apps</h3>
+                        <p class="card-text descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+                    </div>
+                </div>
+            </div><!-- .col -->
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="card-img-top" src="img/evento_2.jpg" alt="imagen evento">
+                    <div class="card-body">
+                        <p class="card-text fecha fw-bold">10 de dicciembre 20:00 horas</p>
+                        <h3 class="card-title fs-5">Marketing en twiter</h3>
+                        <p class="card-text descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+                    </div>
+                </div>
+            </div><!-- .col -->
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="card-img-top" src="img/evento_3.jpg" alt="imagen evento">
+                    <div class="card-body">
+                        <p class="card-text fecha fw-bold">10 de dicciembre 20:00 horas</p>
+                        <h3 class="card-title fs-5">Ventas por internet</h3>
+                        <p class="card-text descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+                    </div>
+                </div>
+            </div><!-- .col -->
+
+            <div class="col-md-6 col-lg-3">
+                <div class="card">
+                    <img class="card-img-top" src="img/evento_4.jpg" alt="imagen evento">
+                    <div class="card-body">
+                        <p class="card-text fecha fw-bold">10 de dicciembre 20:00 horas</p>
+                        <h3 class="card-title fs-5">Todo sobre bitcoin</h3>
+                        <p class="card-text descripcion">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+                    </div>
+                </div>
+            </div><!-- .col -->
+
+        </div>
+    </main>
+
+    <section class="tiendas container-xl mt-5">
+        <div class="row">
+            <div class="col-md-4">
+                <img class="img-fluid" src="img/app_1.png" alt="imagen app">
+            </div>
+            <div class="col-md-4">
+                <img class="logo mt-5 d-block mx-auto" src="img/logo.svg" alt="imagen logo">
+                <p class="text-center fw-bold fs-4 mt-5">Mantente Conectado. Descarga la aplicacion</p>
+                <div class="d-flex gap-4">
+                    <div class="col">
+                        <a href="#">
+                            <img class="img-fluid escalar" src="img/tienda-apple.svg" alt="icono tienda apple">
+                        </a>
+                    </div>
+                    <div class="col">
+                        <a href="#">
+                            <img class="img-fluid escalar" src="img/tienda-android.svg" alt="icono tienda android">
+                        </a>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="col-md-4">
+                <img class="img-fluid" src="img/app_2.png" alt="imagen app">
+            </div>
+        </div>
+    </section>
+    <footer class="footer bg-dark mt-5 pt-4 pb-2 text-white text-center">
+        <div class="container">
+            <div class="d-flex align-items-center border-bottom pb-3">
+                <p class="m-0 me-2 fw-bold">Crea tu propio grupo de meeti</p>
+                <a href="#" class="btn btn-dark border fw-bold escalar">Primeros pasos</a>
+            </div>
+            <div class="row mt-3">
+                
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <p class="fs-5">Tu cuenta</p>
+                    <nav class="nav flex-column">
+                        <a href="#" class="nav-link escalar">Registrarse</a><a href="#" class="nav-link escalar">Iniciar Sesion</a><a href="#" class="nav-link escalar">Ayuda</a>
+                    </nav>
+                </div>
+
+                <div class="col-md-4">
+                    <p class="fs-5">Descubrir</p>
+                    <nav class="nav flex-column">
+                        <a href="#" class="nav-link escalar">Grupos</a><a href="#" class="nav-link escalar">Calendario</a><a href="#" class="nav-link escalar">Temas</a>
+                        <a href="#" class="nav-link escalar">Ciudades</a><a href="#" class="nav-link escalar">Eventos en linea</a><a href="#" class="nav-link escalar">Guias locales</a>
+                    </nav>
+                </div>
+
+                <div class="col-md-4">
+                    <p class="fs-5">Meeti</p>
+                    <nav class="nav flex-column">
+                        <a href="#" class="nav-link escalar">Acerca de</a><a href="#" class="nav-link escalar">Blog</a><a href="#" class="nav-link escalar">Meeti Pro</a>
+                        <a href="#" class="nav-link escalar">Empleo</a><a href="#" class="nav-link escalar">Aplicaciones</a>
+                    </nav>
+                </div>
+            </div>
+               
+
+            <div class="d-flex flex-column flex-md-row mt-5 align-items-center">
+                <p class="m-0 me-5">Meeti</p>
+                <nav class="nav flex-column flex-md-row">
+                    <a href="#" class="nav-link me-md-2 escalar">Acerca de</a><a href="#" class="nav-link me-md-2 escalar">Blog</a><a href="#" class="nav-link me-md-2 escalar">Meeti Pro</a>
+                    <a href="#" class="nav-link me-md-2 escalar">Empleo</a><a href="#" class="nav-link me-md-2 escalar">Aplicaciones</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({
+    duration: 1500
+    });
+</script>
+</body>
+</html>
